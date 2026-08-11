@@ -1,7 +1,7 @@
 import axios from 'axios';
 import { getAccessToken } from './tokenStorage';
 
-const API_BASE_URL = 'http://localhost:4000';
+const API_BASE_URL = 'https://art-society-app.onrender.com';
 
 const api = axios.create({
   baseURL: API_BASE_URL,

@@ -371,7 +371,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 20,
   },
   modalCardWrapper: {
-    width: width - 40,
+    width: Math.min(width - 40, 420),
     backgroundColor: '#FFFFFF',
     borderRadius: 14,
     overflow: 'hidden',
@@ -415,7 +415,7 @@ const styles = StyleSheet.create({
   },
   modalContentMainImage: {
     width: '100%',
-    height: width - 40,
+    height: Math.min(width - 40, 420),
     resizeMode: 'cover',
   },
   cardCaptionDetailsBlock: {
